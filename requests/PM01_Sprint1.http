@@ -1,0 +1,14 @@
+### Health
+GET http://127.0.0.1:8080/api/health
+
+### Info
+GET http://127.0.0.1:8080/api/info
+
+### Tickets
+GET http://127.0.0.1:8080/api/tickets
+
+### Create ticket (замените TS-11 на свой вариант)
+POST http://127.0.0.1:8080/api/tickets
+Content-Type: application/json
+
+{"title":"Не работает принтер","unit_code":"TS-11","category":"Оборудование","priority":"normal"}
