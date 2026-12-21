@@ -1,0 +1,7 @@
+CREATE ROLE s2_reader NOLOGIN NOSUPERUSER;
+CREATE ROLE s2_editor NOLOGIN NOSUPERUSER;
+
+REVOKE ALL PRIVILEGES ON TABLE s2_ts.inventory FROM s2_reader, s2_editor;
+GRANT USAGE ON SCHEMA s2_ts TO s2_reader, s2_editor;
+GRANT SELECT ON TABLE s2_ts.inventory TO s2_reader;
+GRANT SELECT, INSERT, UPDATE ON TABLE s2_ts.inventory TO s2_editor;
